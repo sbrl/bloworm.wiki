@@ -1,0 +1,1 @@
+This page will contain information about Blow Worm's API. For now though, you should look at the top of `api.php` in the main repository.
