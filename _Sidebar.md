@@ -1,4 +1,5 @@
 * [[Home]]
 * [[Installing]]
+* [[API]]
 * [[FAQs]]
 * [[Error Codes]]
