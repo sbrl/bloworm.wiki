@@ -1,10 +1,10 @@
 This page will contain a list of all the possible error codes that blow worm might throw at you, along with a description of what went wrong.
 
 Error codes are useful for several reasons:
-# You can look up the error code to find out more information here.
-# People working on the code can pinpoint which part of the code threw the error (each error code is only thrown from one place in the code).
-# Other users who don't read error messages can give you the error code so you can lookup what went wrong yourself.
+1. You can look up the error code to find out more information here.
+2. People working on the code can pinpoint which part of the code threw the error (each error code is only thrown from one place in the code).
+3. Other users who don't read error messages can give you the error code so you can lookup what went wrong yourself.
 
-Code | Description
-----:|-----------------------------
-0    | A general error has occurred. Only thrown when the error code has not explicitly been set. Please open an issue if you find this kind of error.
+Code | Description               
+----:|--------------------------------
+ 0   | A general error has occurred. Only thrown when the error code has not explicitly been set. Please open an issue if you find this kind of error. 
