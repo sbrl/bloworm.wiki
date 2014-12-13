@@ -11,3 +11,5 @@ Code | Description
  0   | A general error has occurred. Only thrown when the error code has not explicitly been set. Please open an issue if you find this kind of error. 
 1    | No `key` was specified when using the `usermod` action.
 2    | No `value` was specified when using the `usermod` action.
+3    | Blow Worm failed to create the `users/` directory. You may have given PHP insufficient permissions to the folder used for installation.
+4, 5, 6 | Blow worm failed to create a file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
