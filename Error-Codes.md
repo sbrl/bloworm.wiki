@@ -12,4 +12,4 @@ Code | Description
 1    | No `key` was specified when using the `usermod` action.
 2    | No `value` was specified when using the `usermod` action.
 3    | Blow Worm failed to create the `users/` directory. You may have given PHP insufficient permissions to the folder used for installation.
-4, 5, 6, 7 | Blow worm failed to create some file or other during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
+4, 5, 6, 7, 8 | Blow worm failed to create some file or other during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
