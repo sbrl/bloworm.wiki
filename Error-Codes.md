@@ -14,3 +14,5 @@ Code | Description
 3    | Blow Worm failed to create a directory or file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 4    | An unknown entry was found in the initial setup instructions. This is a bug. Please open an issue in the bug tracker.
 5    | Either the user or pass `GET` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
+6    | The user's username or password was incorrect.
+7    | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
