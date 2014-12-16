@@ -17,3 +17,4 @@ Code | Description
 6    | The user's username or password was incorrect.
 7    | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
 8    | You tried to log out without being logged in in the first place.
+9    | The server couldn't find your username in the cookie you sent. You _could_ already be logged out.
