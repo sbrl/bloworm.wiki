@@ -16,3 +16,4 @@ Code | Description
 5    | Either the user or pass `GET` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
 6    | The user's username or password was incorrect.
 7    | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
+8    | You tried to log out without being logged in in the first place.
