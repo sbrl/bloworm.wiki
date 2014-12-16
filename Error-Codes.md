@@ -13,3 +13,4 @@ Code | Description
 2    | No `value` was specified when using the `usermod` action.
 3    | Blow Worm failed to create a directory or file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 4    | An unknown entry was found in the initial setup instructions. This is a bug. Please open an issue in the bug tracker.
+5    | Either the user or pass `GET` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
