@@ -20,3 +20,4 @@ Code | Description
 9    | The server couldn't find your username in the cookie you sent. You _could_ already be logged out.
 10   | Blow Worm failed to save some json to a file.
 11   | The server couldn't log you out because either your username or (most likely) your session key was/were invalid.
+12   | Your session expired. Please try logging in again.
