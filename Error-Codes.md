@@ -21,3 +21,5 @@ Code | Description
 10   | Blow Worm failed to save some json to a file.
 11   | The server couldn't log you out because either your username or (most likely) your session key was/were invalid.
 12   | Your session expired. Please try logging in again.
+13   | You need to be logged in to perform that action. Please try logging in.
+14   | The action you specified was not recognised.
