@@ -24,3 +24,7 @@ Code | Description
 13   | You need to be logged in to perform that action. Please try logging in.
 14   | The action you specified was not recognised.
 15   | You did not specify a url via the `url` GET parameter to add when using the `create` action.
+16   | You didn't specify the `tags` GET parameter in your `share` request.
+17   | You didn't specify the `tags` GET parameter in your `unshare` request.
+18   | You didn't specify an `id` to delete through the `id` GET parameter on your `delete` request.
+19   | You didn't specify the `id` GET parameter in your `update` request.
