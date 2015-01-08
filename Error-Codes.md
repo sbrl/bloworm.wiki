@@ -28,3 +28,4 @@ Code | Description
 17   | You didn't specify the `tags` GET parameter in your `unshare` request.
 18   | You didn't specify an `id` to delete through the `id` GET parameter on your `delete` request.
 19   | You didn't specify the `id` GET parameter in your `update` request.
+20   | You tried to log in while already logged in. Log out first and then try to log in again.
