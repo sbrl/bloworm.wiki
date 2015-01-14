@@ -21,18 +21,18 @@ Code | Description
 301  | Blow Worm failed to create a directory during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 302  | Blow Worm failed to create a file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 303  | An unknown entry was found in the initial setup instructions. This is a bug. Please open an issue in the bug tracker.
-501  | No `key` was specified when using the `usermod` action.
-502  | No `value` was specified when using the `usermod` action.
+401  | The action you specified was not recognised.
+402  | The `action` GET parameter contains non alphabetic characters.
+421  | Either the user or pass `POST` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
+501  | You did not specify a url via the `url` GET parameter to add when using the `create` action.
+502  | You didn't specify the `id` GET parameter in your `update` request.
+504  | You didn't specify an `id` to delete through the `id` GET parameter on your `delete` request.
+505  | You didn't specify the `tags` GET parameter in your `share` request.
+506  | You didn't specify the `tags` GET parameter in your `unshare` request.
+507  | No `key` was specified when using the `usermod` action.
+508  | No `value` was specified when using the `usermod` action.
 701  | Blow Worm failed to save some json to a file.
 702  | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
-5    | Either the user or pass `POST` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
-14   | The action you specified was not recognised.
-15   | You did not specify a url via the `url` GET parameter to add when using the `create` action.
-16   | You didn't specify the `tags` GET parameter in your `share` request.
-17   | You didn't specify the `tags` GET parameter in your `unshare` request.
-18   | You didn't specify an `id` to delete through the `id` GET parameter on your `delete` request.
-19   | You didn't specify the `id` GET parameter in your `update` request.
-21   | The `action` GET parameter contains non alphabetic characters.
 
 Error Code Organisation
 -----------------------
