@@ -8,31 +8,31 @@ Error codes are useful for several reasons:
 
 Code | Description               
 ----:|--------------------------------
- 0   | A general error has occurred. Only thrown when the error code has not explicitly been set. Please open an issue if you find this kind of error. 
-1    | No `key` was specified when using the `usermod` action.
-2    | No `value` was specified when using the `usermod` action.
+ 0   | A general error has occurred. Only thrown when the error code has not explicitly been set. Please open an issue if you find this kind of error.
+121  | The server couldn't find your session cookie in the cookie(s) you sent.
+122  | The server couldn't find your username in the cookie(s) you sent. You _could_ already be logged out.
+123  | Your session expired. Please try logging in again.
+124  | You need to be logged in to perform that action. Please try logging in.
+125  | You need to be logged in to perform that administrator action. Please try logging in.
+126  | You must be an administrator to perform that action. Please log out and then log in again with an administrator account.
+127  | The server couldn't log you out because either your username or (most likely) your session key was/were invalid.
+128  | The user's username or password was incorrect.
+129  | You tried to log in while already logged in. Log out first and then try to log in again.
 301  | Blow Worm failed to create a directory during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 302  | Blow Worm failed to create a file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 303  | An unknown entry was found in the initial setup instructions. This is a bug. Please open an issue in the bug tracker.
-5    | Either the user or pass `GET` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
-6    | The user's username or password was incorrect.
+501  | No `key` was specified when using the `usermod` action.
+502  | No `value` was specified when using the `usermod` action.
+5    | Either the user or pass `POST` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
 7    | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
-8    | You tried to log out without being logged in in the first place.
-9    | The server couldn't find your username in the cookie you sent. You _could_ already be logged out.
 10   | Blow Worm failed to save some json to a file.
-11   | The server couldn't log you out because either your username or (most likely) your session key was/were invalid.
-12   | Your session expired. Please try logging in again.
-13   | You need to be logged in to perform that action. Please try logging in.
-13.5 | You need to be loggged in to perform that administrator action. Please try logging in.
 14   | The action you specified was not recognised.
 15   | You did not specify a url via the `url` GET parameter to add when using the `create` action.
 16   | You didn't specify the `tags` GET parameter in your `share` request.
 17   | You didn't specify the `tags` GET parameter in your `unshare` request.
 18   | You didn't specify an `id` to delete through the `id` GET parameter on your `delete` request.
 19   | You didn't specify the `id` GET parameter in your `update` request.
-20   | You tried to log in while already logged in. Log out first and then try to log in again.
 21   | The `action` GET parameter contains non alphabetic characters.
-22   | You must be an administrator to perform that action. Please log out and then log in again with an administrator account.
 
 Error Code Organisation
 -----------------------
