@@ -23,9 +23,9 @@ Code | Description
 303  | An unknown entry was found in the initial setup instructions. This is a bug. Please open an issue in the bug tracker.
 501  | No `key` was specified when using the `usermod` action.
 502  | No `value` was specified when using the `usermod` action.
+701  | Blow Worm failed to save some json to a file.
+702  | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
 5    | Either the user or pass `POST` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
-7    | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
-10   | Blow Worm failed to save some json to a file.
 14   | The action you specified was not recognised.
 15   | You did not specify a url via the `url` GET parameter to add when using the `create` action.
 16   | You didn't specify the `tags` GET parameter in your `share` request.
