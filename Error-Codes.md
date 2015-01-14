@@ -32,3 +32,22 @@ Code | Description
 20   | You tried to log in while already logged in. Log out first and then try to log in again.
 21   | The `action` GET parameter contains non alphabetic characters.
 22   | You must be an administrator to perform that action. Please log out and then log in again with an administrator account.
+
+Error Code Organisation
+-----------------------
+Now that we have a few errors, we should probably start organising them. We should have specific number ranges for specific kinds of error. This will help to tidy Blow Worm up. This section is an area for me to organise my thoughts on this problem.
+
+Range    | Capacity | Category
+--------:|---------:|--------------
+0        | 1        | Reserved
+1-99     | 98       | Legacy error codes
+100-199  | 99       | Login issues
+120-149  | 29       | Login issues -> Client side
+150-179  | 29       | Login issues -> Server side
+300-399  | 99       | Setup issues
+400-699  | 299      | Parameter issues
+420-499  | 79       | Parameter issues -> Not logged in action
+500-579  | 79       | Parameter issues -> Logged in action
+580-659  | 79       | Parameter issues -> Administrator action
+700-799  | 99       | File Access / Permission issues
+
