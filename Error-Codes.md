@@ -22,6 +22,7 @@ Code | Description
 11   | The server couldn't log you out because either your username or (most likely) your session key was/were invalid.
 12   | Your session expired. Please try logging in again.
 13   | You need to be logged in to perform that action. Please try logging in.
+13.5 | You need to be loggged in to perform that administrator action. Please try logging in.
 14   | The action you specified was not recognised.
 15   | You did not specify a url via the `url` GET parameter to add when using the `create` action.
 16   | You didn't specify the `tags` GET parameter in your `share` request.
