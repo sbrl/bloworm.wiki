@@ -6,6 +6,26 @@ Error codes are useful for several reasons:
 2. People working on the code can pinpoint which part of the code threw the error (each error code is only thrown from one place in the code, except when handling logins).
 3. Other users who don't read error messages can give you the error code so you can lookup what went wrong yourself.
 
+Error Code Ranges
+-----------------
+
+Range    | Capacity | Category
+--------:|---------:|--------------
+0        | 1        | Reserved
+1-99     | 98       | Legacy error codes
+100-199  | 99       | Login issues
+120-149  | 29       | Login issues -> Client side
+150-179  | 29       | Login issues -> Server side
+300-399  | 99       | Setup issues
+400-699  | 299      | Parameter issues
+420-499  | 79       | Parameter issues -> Not logged in action
+500-579  | 79       | Parameter issues -> Logged in action
+580-659  | 79       | Parameter issues -> Administrator action
+700-799  | 99       | File Access / Permission issues
+
+Error Codes
+-----------
+
 Code | Description               
 ----:|--------------------------------
  0   | A general error has occurred. Only thrown when the error code has not explicitly been set. Please open an issue if you find this kind of error.
@@ -33,22 +53,3 @@ Code | Description
 508  | No `value` was specified when using the `usermod` action.
 701  | Blow Worm failed to save some json to a file.
 702  | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
-
-Error Code Organisation
------------------------
-Now that we have a few errors, we should probably start organising them. We should have specific number ranges for specific kinds of error. This will help to tidy Blow Worm up. This section is an area for me to organise my thoughts on this problem.
-
-Range    | Capacity | Category
---------:|---------:|--------------
-0        | 1        | Reserved
-1-99     | 98       | Legacy error codes
-100-199  | 99       | Login issues
-120-149  | 29       | Login issues -> Client side
-150-179  | 29       | Login issues -> Server side
-300-399  | 99       | Setup issues
-400-699  | 299      | Parameter issues
-420-499  | 79       | Parameter issues -> Not logged in action
-500-579  | 79       | Parameter issues -> Logged in action
-580-659  | 79       | Parameter issues -> Administrator action
-700-799  | 99       | File Access / Permission issues
-
