@@ -11,8 +11,9 @@ Code | Description
  0   | A general error has occurred. Only thrown when the error code has not explicitly been set. Please open an issue if you find this kind of error. 
 1    | No `key` was specified when using the `usermod` action.
 2    | No `value` was specified when using the `usermod` action.
-3    | Blow Worm failed to create a directory or file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
-4    | An unknown entry was found in the initial setup instructions. This is a bug. Please open an issue in the bug tracker.
+301  | Blow Worm failed to create a directory during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
+302  | Blow Worm failed to create a file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
+303  | An unknown entry was found in the initial setup instructions. This is a bug. Please open an issue in the bug tracker.
 5    | Either the user or pass `GET` parameters were not passed to the `api.php`. This usually means that the user forgot to enter their username or password.
 6    | The user's username or password was incorrect.
 7    | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
