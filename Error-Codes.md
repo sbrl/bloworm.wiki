@@ -31,3 +31,4 @@ Code | Description
 19   | You didn't specify the `id` GET parameter in your `update` request.
 20   | You tried to log in while already logged in. Log out first and then try to log in again.
 21   | The `action` GET parameter contains non alphabetic characters.
+22   | You must be an administrator to perform that action. Please log out and then log in again with an administrator account.
