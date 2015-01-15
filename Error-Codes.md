@@ -38,6 +38,7 @@ Code | Description
 127  | The server couldn't log you out because either your username or (most likely) your session key was/were invalid.
 128  | The user's username or password was incorrect.
 129  | You tried to log in while already logged in. Log out first and then try to log in again.
+151  | You can't create a new account with that name because that username already exists.
 301  | Blow Worm failed to create a directory during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 302  | Blow Worm failed to create a file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 303  | An unknown entry was found in the initial setup instructions. This is a bug. Please open an issue in the bug tracker.
@@ -52,5 +53,6 @@ Code | Description
 507  | No `key` was specified when using the `usermod` action.
 508  | No `value` was specified when using the `usermod` action.
 581  | No username was specified for the new account. The correct GET paramter is `newusername`.
+582  | 
 701  | Blow Worm failed to save some json to a file.
 702  | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
