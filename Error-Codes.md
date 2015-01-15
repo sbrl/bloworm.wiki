@@ -51,5 +51,6 @@ Code | Description
 506  | You didn't specify the `tags` GET parameter in your `unshare` request.
 507  | No `key` was specified when using the `usermod` action.
 508  | No `value` was specified when using the `usermod` action.
+581  | No username was specified for the new account. The correct GET paramter is `newusername`.
 701  | Blow Worm failed to save some json to a file.
 702  | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
