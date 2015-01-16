@@ -52,7 +52,7 @@ Code | Description
 506  | You didn't specify the `tags` GET parameter in your `unshare` request.
 507  | No `key` was specified when using the `usermod` action.
 508  | No `value` was specified when using the `usermod` action.
-509  | A bookmark with that id could not be found. Emitted by the `delete` action.
+509  | One or more ids you specified couldn't be found. Emitted by the `delete` action.
 581  | No username was specified for the new account. The correct GET paramter is `newusername`.
 582  | 
 701  | Blow Worm failed to save some json to a file.
