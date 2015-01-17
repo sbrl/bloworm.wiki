@@ -54,6 +54,7 @@ Code | Description
 508  | No `value` was specified when using the `usermod` action.
 509  | One or more ids you specified couldn't be found. Emitted by the `delete` action.
 520  | The `url` you specified for the favicon was invalid.
+521  | The server found that a url you specified was invalid while trying to follow redirects.
 581  | No username was specified for the new account. The correct GET parameter is `newusername`.
 582  | User account creation failed: Potentially dangerous characters were found in the new username.
 701  | Blow Worm failed to save some json to a file.
