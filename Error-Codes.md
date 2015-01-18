@@ -57,5 +57,6 @@ Code | Description
 521  | The server found that a url you specified was invalid while trying to follow redirects.
 581  | No username was specified for the new account. The correct GET parameter is `newusername`.
 582  | User account creation failed: Potentially dangerous characters were found in the new username.
-701  | Blow Worm failed to save some json to a file.
-702  | Blow Worm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
+701  | Bloworm failed to save some json to a file.
+702  | Bloworm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
+710  | Bloworm failed to fetch the headers from a url while attempting to find it's associated favicon. 
