@@ -61,3 +61,6 @@ Code | Description
 702  | Bloworm failed to read in the hash of the user's password. This could either be a permissions issue, or that the file doesn't exist. If the file doesn't exist, you will need to repair this manually.
 710  | Bloworm failed to fetch the headers from a url while attempting to find it's associated favicon. 
 711  | Bloworm failed to download a url while trying to locate it's associated favicon.
+712  | Bloworm failed to fetch the headers from a url while finding a webpage's title.
+713  | Bloworm failed to download a url while finding a webpage's title.
+714  | Bloworm failed to fetch the headers a url while following redirects.
