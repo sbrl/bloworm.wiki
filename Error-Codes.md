@@ -38,6 +38,7 @@ Code | Description
 127  | The server couldn't log you out because either your username or (most likely) your session key was/were invalid.
 128  | The user's username or password was incorrect.
 129  | You tried to log in while already logged in. Log out first and then try to log in again.
+130  | You typed your password incorrectly when trying to change your password.
 151  | You can't create a new account with that name because that username already exists.
 301  | Blow Worm failed to create a directory during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
 302  | Blow Worm failed to create a file during the initial setup. You may have given PHP insufficient permissions to the folder used for installation.
@@ -52,7 +53,9 @@ Code | Description
 506  | You didn't specify the `tags` GET parameter in your `unshare` request.
 507  | No `key` was specified when using the `usermod` action.
 508  | No `value` was specified when using the `usermod` action.
-509  | One or more ids you specified couldn't be found. Emitted by the `delete` action.
+509  | You didn't specify your old password while trying to change it to a new one.
+510  | You specified a user setting key that could be found while trying to change your personal settings.
+511  | One or more ids you specified couldn't be found. Emitted by the `delete` action.
 520  | The `url` you specified for the favicon was invalid.
 521  | The server found that a url you specified was invalid while trying to follow redirects.
 581  | No username was specified for the new account. The correct GET parameter is `newusername`.
