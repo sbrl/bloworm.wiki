@@ -58,10 +58,11 @@ Code | Description
 511  | One or more ids you specified couldn't be found. Emitted by the `delete` action.
 520  | The `url` you specified for the favicon was invalid.
 521  | The server found that a url you specified was invalid while trying to follow redirects.
-530  | You didn't specify the content-length header when importing data.
-531  | You tried to send too much data to the server when importing stuff. This import will need to be done manually.
-532  | You sent some invalid data to the server when importing stuff. Data should be valid gzipped JSON.
-533  | The JSON you sent when importing something was invalid.
+530  | You sent a request with a type other than POST or PUT to the import action.
+531  | You didn't specify the content-length header when importing data.
+532  | You tried to send too much data to the server when importing stuff. This import will need to be done manually.
+533  | You sent some invalid data to the server when importing stuff. Data should be valid gzipped JSON.
+534  | The JSON you sent when importing something was invalid.
 581  | No username was specified for the new account. The correct GET parameter is `newusername`.
 582  | User account creation failed: Potentially dangerous characters were found in the new username.
 701  | Bloworm failed to save some json to a file.
