@@ -55,7 +55,8 @@ Code | Description
 508  | No `value` was specified when using the `usermod` action.
 509  | You didn't specify your old password while trying to change it to a new one.
 510  | You specified a user setting key that could be found while trying to change your personal settings.
-511  | One or more ids you specified couldn't be found. Emitted by the `delete` action.
+511  | To regenerate your public api key, you need to set the POST parameter `value` to `yes`.
+512  | One or more ids you specified couldn't be found. Emitted by the `delete` action.
 520  | The `url` you specified for the favicon was invalid.
 521  | The server found that a url you specified was invalid while trying to follow redirects.
 530  | You sent a request with a type other than POST or PUT to the import action.
